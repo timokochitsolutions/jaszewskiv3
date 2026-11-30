@@ -1,0 +1,119 @@
+{
+ "hinweis": "Google-Bewertungen fuer die Startseite. Neue Bewertung = neuer Eintrag in 'liste', danach python _build/build.py ausfuehren. 'note' und 'anzahl' von Hand an das Google-Profil anpassen.",
+ "note": "4,8",
+ "anzahl": 22,
+ "link": "https://www.google.com/maps?cid=12042694973739347173",
+ "liste": [
+  {
+   "name": "B West",
+   "sterne": 5,
+   "text": "Fairer Preis, für sehr gute Arbeit. Alle Fragen beantwortet und gute Lösungen gefunden.\nSehr freundliches Team mit sauberer und schneller Arbeitsweise. Umsichtig und rücksichtsvoll. Würde ich jederzeit wieder beauftragen.\nUmfang: Zaun, Pflaster und Rollrasen"
+  },
+  {
+   "name": "Stefan K.",
+   "sterne": 5,
+   "text": "Absolut empfehlenswert! Die Pflasterarbeiten an unserer Garage wurden sehr kurzfristig, unkompliziert und zuverlässig umgesetzt. Die Abstimmung war super, die Arbeiten wurden sauber und professionell ausgeführt und das Ergebnis überzeugt uns voll und ganz. Vielen Dank für die schnelle und tolle Umsetzung!"
+  },
+  {
+   "name": "Martin M.",
+   "sterne": 5,
+   "text": "Bei allen bisherigen Aufträgen (Terasse, Rasen und Vorgarten) sehr zuverlässig gearbeitet und sehr freundlich beraten. Kurzfrstige Termine waren, zumindest bei unseren Anfragen, möglich.\nAuf jeden Fall zu empfehlen."
+  },
+  {
+   "name": "Markus E.",
+   "sterne": 5,
+   "text": "Garten und Landschaftsbau Jaszewski Hat einen umfangreichen Grünschnitt in unserem Garten durchgeführt. Die Arbeiten wurden vorab treffend besprochen und wenige Tage später dann wie besprochen, zuverlässig und sehr gut ausgeführt. Gerne wieder!"
+  },
+  {
+   "name": "Ernst S.",
+   "sterne": 5,
+   "text": "Habe die Firma Jaszewski über das Internet gefunden. War das mit Abstand günstigste Angebot. Beim Start waren wir noch im Urlaub. Aber es klappte alles Super. Sogar noch einige bessere Ideen wurden eingebracht und umgesetzt. Bin Hochzufrieden mit Erledigung, Pünktlichkeit und Qualität. Kann ich empfehlen."
+  },
+  {
+   "name": "Andre",
+   "sterne": 5,
+   "text": "Sehr nette und freundliche Mitarbeiter !\nFachlich und preislich sehr gut !\nPünktlich und zuverlässig.\nBringe eigene Ideen mit in das Projekt ein und setzen kurzfristige Änderungen professionell und unbürokratisch um.\nSelten so gute, professionelle und zuverlässige Handwerker erlebt.\nNur zu empfehlen !!"
+  },
+  {
+   "name": "Carmen K.",
+   "sterne": 5,
+   "text": "Schnell! Zuverlässig!!!Freundlich\nDie besten Handwerker die man sich vorstellen kann"
+  },
+  {
+   "name": "Marius K.",
+   "sterne": 5,
+   "text": "Sehr zuverlässig! Absprachen werden eingehalten und schnell umgesetzt. Mitarbeiter sind immer erreichbar und beantworten alle aufkommenden Fragen. Pflasterarbeiten (100qm) wurden zur vollsten Zufriedenheit erledigt, kleinere Fehler wurden im Nachgang ohne Probleme beseitigt :)\nLeider verlangen viele Gartenbauer momentan sehr unrealistische Preise! Bei Herrn Jaszewski hat man auf jeden Fall das Gefühl, dass Preis Leistung noch stimmt!!! Hier packt der Chef noch selber an!!!"
+  },
+  {
+   "name": "Sarah R.",
+   "sterne": 5,
+   "text": "Ich kann nur positives sagen :)\nSie haben bei uns die kompletten Pflaster arbeiten gemacht Zäune gesetzt Gartentor eingebaut die ganze Terrasse gepflastert ebenso wie unsere Gartenhütte professionell aufgebaut, stets zuverlässig und sehr gute Arbeit geleistet. Dazu kommt noch das wenn irgendwas mal war man sie jederzeit erreicht hat und sie auch sehr schnell dann vor Ort waren:) wir freuen uns schon sehr auf die Zusammenarbeit unseres Vorgartens mit Ihnen:) durch und durch ein Super Team !"
+  },
+  {
+   "name": "Ajit P.",
+   "sterne": 5,
+   "text": "Sehr gute Kommunikation, freundliches Team, 100% professionelle und saubere Arbeit. Wir sind mit der Arbeit sehr zufrieden, wir beauftragen die Firma erneut. Die Kosten sind transparent und nachvollziehbar."
+  },
+  {
+   "name": "Aniteb S.",
+   "sterne": 5,
+   "text": "Perfekte Ausführung! Sie sind pünktlich, alle Absprachen wurden eingehalten. Das Preis-Leistungsverhältnis stimmte. Die Mitarbeiter sind sehr hilfsbereit, höflich und kreativ. Können wir wirklich weiter empfehlen."
+  },
+  {
+   "name": "Oliver H.",
+   "sterne": 5,
+   "text": "Das Team von Garten und Landschaftsbau Jaszewski, erledigt schon seit längerem die Gartenpflege und den Winterdienst für unsere Immobilen.\nSeit Anfang an läuft alles sauber und nach Plan, auf Rückfragen wird auch zügig geantwortet, deshalb kann ich das Team nur weiterempfehlen!"
+  },
+  {
+   "name": "Harald B.",
+   "sterne": 5,
+   "text": "Gute Arbeit, guter Preis, flexibel und ideenreich bei der Planung und Ausführung.\nGanz klare Empfehlung\nErstellt wurden Wege zum bzw. Um das Haus herum sowie der Einbau von Mutterboden.\nGerne wieder."
+  },
+  {
+   "name": "Maik L.",
+   "sterne": 5,
+   "text": "Hervorragende Leistung. Halten unser Grundstück fit und wirklich alle Arbeiten sehr schnell und sehr akkurat."
+  },
+  {
+   "name": "Dennis P.",
+   "sterne": 5,
+   "text": "Kompetent, Pünktlich, Freundlich ,Schnell ich kann die Männer nur empfehlen, wir waren mehr als zufrieden."
+  },
+  {
+   "name": "Gerda K.",
+   "sterne": 5,
+   "text": "-Netter Chef & Mitarbeiter\n-Preis-Leistung stimmt\n-Zusagen wurden eingehalten\n-Schnelle & saubere Ausführung\n-Gerne wieder!"
+  },
+  {
+   "name": "Robin M.",
+   "sterne": 5,
+   "text": "Super bin top zufrieden, arbeiten sehr professionell und schnell danke ☺️"
+  },
+  {
+   "name": "Michael M.",
+   "sterne": 5,
+   "text": "Cooles Team, haben immer Ideen und Lösungsvorschläge."
+  },
+  {
+   "name": "P. F.",
+   "sterne": 5,
+   "text": ""
+  },
+  {
+   "name": "Roland N.",
+   "sterne": 5,
+   "text": ""
+  },
+  {
+   "name": "Maximilian M.",
+   "sterne": 5,
+   "text": ""
+  },
+  {
+   "name": "Flitz P.",
+   "sterne": 1,
+   "text": "Leider keine Reaktion auf Emails. Schade, wenn man Unternehmen in der Region unterstützen will, aber diese nicht reagieren. Es ging hier um einen Auftragswert von 6 bis 8000 Euro......"
+  }
+ ],
+ "stand": "27.11.2026, alle 22 Rezensionen aus dem Google-Profil"
+}
